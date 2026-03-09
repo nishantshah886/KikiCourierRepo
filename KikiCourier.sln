@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33213.308
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KikiCourier.Console", "KikiCourier.Console\KikiCourier.Console.csproj", "{B211BB7B-E0DE-4102-BBC3-52F64C0637A9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KikiCourier.Domain", "KikiCourier.Domain\KikiCourier.Domain.csproj", "{6B22F013-3E89-4F61-A5FA-70D1BE514D7C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KikiCourier.Application", "KikiCourier.Application\KikiCourier.Application.csproj", "{C630C6C0-D0A0-4B53-B5F5-30BFC7AB350A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KikiCourier.Infrastructure", "KikiCourier.Infrastructure\KikiCourier.Infrastructure.csproj", "{A9FD7750-CFFA-4E8A-A840-6910503AFCC0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KikiCourier.Tests", "KikiCourier.Tests\KikiCourier.Tests.csproj", "{3025A0D2-EAAC-4E84-A0B9-5D9362C5A25D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B211BB7B-E0DE-4102-BBC3-52F64C0637A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B211BB7B-E0DE-4102-BBC3-52F64C0637A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B211BB7B-E0DE-4102-BBC3-52F64C0637A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B211BB7B-E0DE-4102-BBC3-52F64C0637A9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6B22F013-3E89-4F61-A5FA-70D1BE514D7C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B22F013-3E89-4F61-A5FA-70D1BE514D7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B22F013-3E89-4F61-A5FA-70D1BE514D7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B22F013-3E89-4F61-A5FA-70D1BE514D7C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C630C6C0-D0A0-4B53-B5F5-30BFC7AB350A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C630C6C0-D0A0-4B53-B5F5-30BFC7AB350A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C630C6C0-D0A0-4B53-B5F5-30BFC7AB350A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C630C6C0-D0A0-4B53-B5F5-30BFC7AB350A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A9FD7750-CFFA-4E8A-A840-6910503AFCC0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9FD7750-CFFA-4E8A-A840-6910503AFCC0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9FD7750-CFFA-4E8A-A840-6910503AFCC0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9FD7750-CFFA-4E8A-A840-6910503AFCC0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3025A0D2-EAAC-4E84-A0B9-5D9362C5A25D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3025A0D2-EAAC-4E84-A0B9-5D9362C5A25D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3025A0D2-EAAC-4E84-A0B9-5D9362C5A25D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3025A0D2-EAAC-4E84-A0B9-5D9362C5A25D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EF9BD454-1A2A-4AC2-B20B-1C9924A9D7C6}
+	EndGlobalSection
+EndGlobal
